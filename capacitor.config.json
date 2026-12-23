@@ -1,0 +1,16 @@
+{
+    "appId": "com.example.portal.app263524437568163",
+    "appName": "Jeera",
+    "webDir": "www",
+    "server": {
+        "url": "https://www.jotform.com/app/263524437568163?portalMobileExport=android",
+        "cleartext": false,
+        "allowNavigation": [
+            "www.jotform.com"
+        ]
+    },
+    "includePlugins": [
+        "@capacitor/app",
+        "@capacitor/device"
+    ]
+}
